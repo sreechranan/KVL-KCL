@@ -14,7 +14,7 @@ Sl. No. Apparatus Specification Quantity
 5. Connecting wires few
 
 ## Procedure:
-
+ 
 1. Make the connections as per the circuit diagram.
 2. Switch ON the power supply and apply voltage as per the circuit diagram.
 3. Measure the voltages and currents and note down the values in the tabular column
